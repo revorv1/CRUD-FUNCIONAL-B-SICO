@@ -1,0 +1,50 @@
+body {
+    font-family:  'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+    background-color: #9692c7;
+}
+.botao-cadastrar {
+    background-color: #c8c8da;
+    color: rgb(63, 47, 202);
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    
+}
+.botao-remover {
+    background-color: #c8c8da;
+    color: rgb(63, 47, 202);
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    
+}
+li {
+    display: flex;
+    justify-content: space-between;             
+    align-items: center; 
+    max-width: 500px;                 
+}
+ul {
+    list-style-type: none; 
+    padding: 0;             
+}
+.container {
+    max-width: 600px;
+    margin:0 auto;
+    padding: 20px;
+}
+.formulario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.botao-cadastrar:hover , .botao-remover:hover {
+    background-color: #c08922;
+}
